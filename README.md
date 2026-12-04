@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/sergioandreslosadalavao-oss/NatureEarth/main/frontend/public/earth.svg" width="120" alt="Nature Earth" />
 </p>
 
-<h1 align="center">🌍 Nature Earth</h1>
+<h1 align="center">Nature Earth</h1>
 
 <p align="center">
   <b>Explora la biodiversidad del planeta en un globo 3D interactivo</b><br/>
@@ -21,19 +21,19 @@
 
 ---
 
-## ✨ ¿Qué es Nature Earth?
+## ¿Qué es Nature Earth?
 
 Una plataforma educativa donde la **biodiversidad vive en un globo 3D**: explorás especies de todo el mundo, cada dato verificado y **con su fuente citada** (iNaturalist · IUCN Red List · NCBI Taxonomy · Semantic Scholar).
 
 **El globo es la interfaz.** Marcadores de colores por categoría taxonómica, click para volar hasta la especie, y un chatbot que responde solo con datos de la base curada.
 
-### 🧭 Cómo funciona
+### Cómo funciona
 
 | 1. Explorá | 2. Conocé | 3. Desbloqueá |
 |---|---|---|
 | Gira el globo, zoom con scroll, tocá los marcadores | Ficha con fuente citada en cada dato | Planes de suscripción con más profundidad |
 
-## 🚀 Quick path
+## Quick path
 
 ```bash
 # 1. Backend (puerto 8080)
@@ -47,7 +47,7 @@ cd frontend && npm install && npm run dev
 
 > Requisitos: Java 21 · Node.js 20+ · PostgreSQL 15+ (con PostGIS y pgvector)
 
-## 📦 Stack
+## Stack
 
 | Capa | Tecnología | Detalle |
 |------|-----------|---------|
@@ -56,17 +56,17 @@ cd frontend && npm install && npm run dev
 | **Base de datos** | PostgreSQL 18 · PostGIS · pgvector | Vistas por plan, búsqueda tolerante y semántica |
 | **APIs externas** | iNaturalist · IUCN · NCBI · Semantic Scholar | Consumidas por el agente de recolección (24h) |
 
-## 💳 Modelo de suscripción
+## Modelo de suscripción
 
 | Plan | Costo | Chatbot | Información |
 |------|-------|:-------:|-------------|
-| **Casual** | Gratis (registro por defecto) | ❌ | Nombre, distribución, observaciones, imágenes |
-| **Estudiante** | Suscripción | ✅ | + Fisionomía, hábitat, alimentación, estado IUCN |
-| **Investigador** | Suscripción | ✅ | + Taxonomía NCBI, población, amenazas, papers, cuidados |
+| **Casual** | Gratis (registro por defecto) |  Nombre, distribución, observaciones, imágenes |
+| **Estudiante** | Suscripción |  + Fisionomía, hábitat, alimentación, estado IUCN |
+| **Investigador** | Suscripción |  + Taxonomía NCBI, población, amenazas, papers, cuidados |
 
 > **Principio de confiabilidad:** todo dato mostrado tiene su fuente citada. Si un dato no tiene fuente confiable, no se muestra.
 
-## 📁 Estructura del monorepo
+## Estructura del monorepo
 
 ```
 NatureEarth/
@@ -81,7 +81,7 @@ NatureEarth/
     └── Elicitacion de preguntas/ → Instrumentos de entrevista
 ```
 
-## 🔌 Endpoints principales
+## Endpoints principales
 
 | Método | Ruta | Acceso | Descripción |
 |--------|------|--------|-------------|
@@ -95,10 +95,10 @@ NatureEarth/
 
 Swagger UI disponible en `http://localhost:8080/swagger-ui.html`
 
-## 👥 Equipo
+##  Equipo
 
 | Rol | Integrante | Enfoque |
 |-----|-----------|---------|
-| 🧭 Product Owner · Full Stack | **Sergio Andrés Losada Lavao** | Visión, frontend, agente de recolección |
-| ⚙️ Scrum Master · Backend | **Michael Steven Cardenas Ruiz** | API, seguridad, base de datos |
-| 🎨 Dev Team · Frontend | **José Ángel Mejía Pérez** | Interfaz, globo 3D, experiencia de usuario |
+| Product Owner · Full Stack | **Sergio Andrés Losada Lavao** | Visión, frontend, agente de recolección |
+| Scrum Master · Backend | **Michael Steven Cardenas Ruiz** | API, seguridad, base de datos |
+| Dev Team · Frontend | **José Ángel Mejía Pérez** | Interfaz, globo 3D, experiencia de usuario |
