@@ -95,7 +95,11 @@ NatureEarth/
 
 Swagger UI disponible en `http://localhost:8080/swagger-ui.html`
 
+<<<<<<< HEAD
 ## Equipo
+=======
+##  Equipo
+>>>>>>> develop
 
 | Rol | Integrante | Enfoque |
 |-----|-----------|---------|
